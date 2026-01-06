@@ -1,0 +1,162 @@
+/* Reset CSS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background-color: #f4f4f4;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Banner */
+.banner {
+    background-color: #DA291C; /* Merah MU */
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+    border-bottom: 5px solid #000;
+}
+
+.banner h1 {
+    font-size: 3em;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+#clock {
+    margin-top: 10px;
+    font-weight: bold;
+    background-color: rgba(0,0,0,0.3);
+    display: inline-block;
+    padding: 5px 15px;
+    border-radius: 5px;
+}
+
+/* Navigasi */
+nav {
+    background-color: #000;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li {
+    margin: 0;
+}
+
+nav ul li a {
+    display: block;
+    padding: 15px 25px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+nav ul li a:hover, nav ul li a.active {
+    background-color: #FBE122; /* Kuning Emas MU */
+    color: #000;
+}
+
+/* Konten Utama */
+main {
+    flex: 1; /* Agar footer selalu di bawah */
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 0 20px;
+    width: 100%;
+}
+
+.content-box {
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.content-box h2 {
+    border-bottom: 2px solid #DA291C;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+    color: #DA291C;
+}
+
+.responsive-img {
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+/* Gallery Style (Grid Layout) */
+.gallery-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.gallery-item {
+    border: 1px solid #ddd;
+    padding: 15px;
+    text-align: center;
+    border-radius: 5px;
+}
+
+.gallery-item img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 10px;
+    border: 3px solid #DA291C;
+}
+
+/* Form Style */
+.mu-form label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.mu-form input, 
+.mu-form select, 
+.mu-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.mu-form button {
+    background-color: #DA291C;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    width: 100%;
+}
+
+.mu-form button:hover {
+    background-color: #b31b1b;
+}
+
+/* Footer */
+footer {
+    background-color: #000;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+    margin-top: auto;
+    border-top: 5px solid #FBE122;
+}
